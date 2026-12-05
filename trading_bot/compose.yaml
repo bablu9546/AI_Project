@@ -1,0 +1,16 @@
+services:
+  trading-bot:
+    build: .
+    restart: unless-stopped
+    env_file:
+      - .env
+    environment:
+      DATA_DIR: /app/var
+      DATABASE_PATH: /app/var/trading_bot.sqlite3
+      LOG_PATH: /app/var/trading_bot.log
+      KILL_SWITCH_FILE: /app/var/STOP_TRADING
+    volumes:
+      - trading_bot_data:/app/var
+
+volumes:
+  trading_bot_data:
