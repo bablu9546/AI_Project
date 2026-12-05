@@ -1,0 +1,35 @@
+2026-12-04 09:55:43,894 INFO trading_bot: Connection OK: binance BTC/USDT 5m; latest completed candle=1796358000000 close=51942.21
+2026-12-04 09:56:18,877 INFO trading_bot: Connection OK: binance BTC/USDT 5m; latest completed candle=1796358000000 close=51942.21
+2026-12-04 10:01:16,084 INFO trading_bot: Connected to binance for BTC/USDT (5m), mode=PAPER SPOT
+2026-12-04 10:01:16,452 INFO trading_bot: bar=1796358300000 close=52104.62 RSI=46.9 ATR=0.4270% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=0
+2026-12-04 10:05:19,130 INFO trading_bot: bar=1796358600000 close=51999.98 RSI=34.2 ATR=0.4049% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=1
+2026-12-04 10:10:22,550 INFO trading_bot: bar=1796358900000 close=52017.81 RSI=29.5 ATR=0.4007% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=2
+2026-12-04 10:15:27,864 INFO trading_bot: bar=1796359200000 close=51884.04 RSI=25.9 ATR=0.3978% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=3
+2026-12-04 10:20:03,095 INFO trading_bot: bar=1796359500000 close=51807.65 RSI=26.3 ATR=0.3951% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=4
+2026-12-04 11:27:03,921 INFO trading_bot: bar=1796363400000 close=51668.11 RSI=41.9 ATR=0.4186% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=5
+2026-12-04 11:30:06,557 INFO trading_bot: bar=1796363700000 close=51530.32 RSI=40.1 ATR=0.4319% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=6
+2026-12-04 11:37:39,172 INFO trading_bot: Connected to binance for BTC/USDT (5m), mode=PAPER SPOT
+2026-12-04 11:37:39,575 INFO trading_bot: bar=1796364000000 close=51779.53 RSI=51.0 ATR=0.4569% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=7
+2026-12-04 11:40:11,444 INFO trading_bot: bar=1796364300000 close=51779.35 RSI=53.7 ATR=0.4598% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=8
+2026-12-04 11:45:17,471 INFO trading_bot: bar=1796364600000 close=52027.88 RSI=60.1 ATR=0.4895% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=9
+2026-12-04 11:50:23,199 INFO trading_bot: bar=1796364900000 close=51870.73 RSI=58.0 ATR=0.4907% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=10
+2026-12-04 13:54:00,514 WARNING trading_bot: Market data unavailable (Market data request failed (ExchangeNotAvailable)); retry 1
+2026-12-04 13:54:31,833 INFO trading_bot: bar=1796372100000 close=50492.9 RSI=36.8 ATR=0.7110% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=11
+2026-12-04 13:55:02,322 INFO trading_bot: bar=1796372400000 close=50404.4 RSI=38.4 ATR=0.7443% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=12
+2026-12-04 13:55:38,341 INFO trading_bot: Connected to binance for BTC/USDT (5m), mode=PAPER SPOT
+2026-12-04 14:00:12,172 INFO trading_bot: bar=1796372700000 close=50183.12 RSI=31.1 ATR=0.7511% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=13
+2026-12-04 14:05:15,722 INFO trading_bot: bar=1796373000000 close=51500.56 RSI=54.0 ATR=0.8992% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=14
+2026-12-04 14:10:18,827 INFO trading_bot: bar=1796373300000 close=50963.64 RSI=45.1 ATR=0.9756% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=15
+2026-12-04 14:15:21,802 INFO trading_bot: bar=1796373600000 close=50750.55 RSI=42.4 ATR=0.9938% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=16
+2026-12-04 14:20:25,199 INFO trading_bot: bar=1796373900000 close=50645.25 RSI=41.8 ATR=0.9941% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=17
+2026-12-04 14:25:28,438 INFO trading_bot: bar=1796374200000 close=50827.03 RSI=46.4 ATR=0.9819% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=18
+2026-12-04 14:30:02,094 INFO trading_bot: bar=1796374500000 close=51176.17 RSI=53.1 ATR=0.9816% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=19
+2026-12-04 14:35:05,672 INFO trading_bot: bar=1796374800000 close=51025.63 RSI=58.5 ATR=0.9257% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=20
+2026-12-04 14:40:09,103 INFO trading_bot: bar=1796375100000 close=50951.87 RSI=54.1 ATR=0.9085% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=21
+2026-12-04 14:45:12,925 INFO trading_bot: bar=1796375400000 close=50974.38 RSI=56.9 ATR=0.8794% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=22
+2026-12-04 14:50:16,380 INFO trading_bot: bar=1796375700000 close=50966.73 RSI=53.1 ATR=0.8645% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=23
+2026-12-04 14:55:21,197 INFO trading_bot: bar=1796376000000 close=51150.62 RSI=58.0 ATR=0.8608% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=24
+2026-12-04 15:00:24,542 INFO trading_bot: bar=1796376300000 close=50872.26 RSI=55.1 ATR=0.8575% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=25
+2026-12-04 15:05:27,889 INFO trading_bot: bar=1796376600000 close=50913.96 RSI=56.9 ATR=0.8274% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=26
+2026-12-04 15:10:01,243 INFO trading_bot: bar=1796376900000 close=51041.37 RSI=62.0 ATR=0.8119% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=27
+2026-12-04 15:15:04,390 INFO trading_bot: bar=1796377200000 close=50785.95 RSI=35.9 ATR=0.6541% action=hold equity=10000.00 daily=0.00% drawdown=0.00% RL_updates=28
