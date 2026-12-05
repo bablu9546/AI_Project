@@ -1,0 +1,29 @@
+services:
+  ollama:
+    image: ollama/ollama:latest
+    restart: unless-stopped
+    volumes:
+      - ollama_data:/root/.ollama
+    expose:
+      - "11434"
+
+  denkar:
+    build: .
+    image: denkar-chat:local
+    restart: unless-stopped
+    depends_on:
+      - ollama
+    environment:
+      NODE_ENV: production
+      HOST: 0.0.0.0
+      PORT: 3000
+      OLLAMA_BASE_URL: http://ollama:11434
+      OLLAMA_MODEL: ${OLLAMA_MODEL:-qwen3:4b}
+      TRUST_PROXY: ${TRUST_PROXY:-false}
+      CHAT_PASSWORD: ${CHAT_PASSWORD:?Set CHAT_PASSWORD in .env}
+      CHAT_SESSION_SECRET: ${CHAT_SESSION_SECRET:?Set CHAT_SESSION_SECRET in .env}
+    ports:
+      - "127.0.0.1:3000:3000"
+
+volumes:
+  ollama_data:

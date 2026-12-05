@@ -1,0 +1,9 @@
+{
+  "name": "Denkar AI Chat",
+  "short_name": "Denkar",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#101311",
+  "theme_color": "#101311",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}

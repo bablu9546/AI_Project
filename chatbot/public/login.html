@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#101311">
+    <title>Sign in — Denkar</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="/login.css">
+    <script src="/login.js" defer></script>
+  </head>
+  <body class="login-body">
+    <main class="login-card">
+      <a class="brand login-brand" href="/" aria-label="Denkar home">
+        <span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 32 32"><path d="M16 2.8 19.4 12.6 29.2 16l-9.8 3.4L16 29.2l-3.4-9.8L2.8 16l9.8-3.4L16 2.8Z"/><circle cx="16" cy="16" r="3.1"/></svg></span>
+        <span class="brand-name">denkar<span class="brand-period">.</span></span>
+      </a>
+      <div class="login-art" aria-hidden="true"><span class="login-ring ring-one"></span><span class="login-ring ring-two"></span><span class="login-star">✳</span><span class="login-art-dot"></span></div>
+      <p class="eyebrow">A QUIETER KIND OF CLARITY</p>
+      <h1>Welcome back.</h1>
+      <p class="login-copy">Your space to think things through is right here.</p>
+      <form id="loginForm">
+        <label for="password">Workspace password</label>
+        <div class="password-wrap"><input id="password" name="password" type="password" autocomplete="current-password" required autofocus><button type="button" id="togglePassword" aria-label="Show password">Show</button></div>
+        <p class="login-error" id="loginError" role="alert" hidden></p>
+        <button class="login-submit" type="submit"><span>Continue</span><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14m-7-7 7 7-7 7"/></svg></button>
+      </form>
+      <p class="login-footnote"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 22s8-4 8-11V5l-8-3-8 3v6c0 7 8 11 8 11Z"/><path d="m9 12 2 2 4-4"/></svg> This workspace is protected with a private sign-in.</p>
+    </main>
+  </body>
+</html>

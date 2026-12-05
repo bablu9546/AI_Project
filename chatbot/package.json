@@ -1,0 +1,14 @@
+{
+  "name": "denkar-chatbot",
+  "version": "1.0.0",
+  "private": true,
+  "description": "A responsive AI chat application powered by local open models through Ollama.",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node --env-file-if-exists=.env server.mjs",
+    "dev": "node --watch --env-file-if-exists=.env server.mjs"
+  }
+}
