@@ -1,0 +1,21 @@
+{
+  "name": "credit-card-fraud-detection",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "workspaces": [
+    "apps/api",
+    "apps/web",
+    "packages/fraud-core"
+  ],
+  "scripts": {
+    "dev": "concurrently -k -n api,web -c blue,green \"npm run dev --workspace @fraud/api\" \"npm run dev --workspace @fraud/web\"",
+    "build": "npm run build --workspace @fraud/web",
+    "preview": "npm run preview --workspace @fraud/web",
+    "start": "npm run start --workspace @fraud/api"
+  },
+  "devDependencies": {
+    "concurrently": "9.2.5"
+  }
+}
+
